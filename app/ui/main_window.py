@@ -137,7 +137,7 @@ class MainWindow(FluentWindow):
 
     def __init__(self, initial_devices: list[DeviceConfig]) -> None:
         super().__init__()
-        self.setWindowTitle("串口设备调试工具")
+        self.setWindowTitle("串口设备调试工具 [Win Test 20261222]")
         self.resize(1280, 760)
 
         self._manager = SerialManager()

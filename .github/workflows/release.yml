@@ -12,7 +12,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [windows-latest, macos-latest, ubuntu-22.04]
+        os: >-
+          ${{ fromJSON(github.ref == 'refs/heads/test/win-smoke-20261222'
+              && '["windows-latest"]' || '["windows-latest", "macos-latest", "ubuntu-22.04"]') }}
 
     runs-on: ${{ matrix.os }}
 
